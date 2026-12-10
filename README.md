@@ -37,6 +37,14 @@ Relational sales model in MySQL with an interactive Power BI dashboard covering 
 
 `SQL` `MySQL` `Power BI` `DAX` `Excel`
 
+### [Automated Parking System Simulator](https://github.com/sushant342/parking-system-simulator)
+Menu-driven Python console app that simulates a car park end to end.
+- Parks and retrieves vehicles with duplicate and capacity checks
+- Calculates charges with tiered pricing and rounded-up overstay penalties
+- Live status report: occupancy, average stay and vehicles over the time limit
+
+`Python`
+
 ---
 
 ## 📫 Connect with me
